@@ -25,6 +25,11 @@ $sitepad['SECURE_AUTH_SALT'] = '8IDiyzmfX54aLcDuwW1oCZ16aRtXryz9Z0myDnMRNv64xCW7
 $sitepad['LOGGED_IN_SALT'] = 'BRfwUTOo3VoAsO0wNOxcQP0eFHSSHrsikSBqPDXvruwnUsBa73umNJMeWam4W5B0';
 $sitepad['NONCE_SALT'] = 'j5fIhqMKMNvWsdQ91lKkSyLh2LPUf9KRJiL5m2KoyWy7nwuSHR99npE2jOkMEOrz';
 
+$gladmanSwap = __DIR__ . '/gladman-swap-images.php';
+if (is_file($gladmanSwap)) {
+	include $gladmanSwap;
+}
+
 if(!include_once($sitepad['editor_path'].'/site-inc/bootstrap.php')){
 	die('Could not include the bootstrap.php. One of the reasons could be open_basedir restriction !');
 }
