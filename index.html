@@ -1,0 +1,143 @@
+<!DOCTYPE html><html lang="en-ZA"><head><meta charset="windows-1252">
+
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Gladman Solutions designs reliable VoIP, SIP trunking and cloud telephony infrastructure for modern businesses in South Africa.">
+  <meta name="theme-color" content="#0b1220">
+  <title>Gladman Solutions | VoIP Engineering &amp; Cloud Telephony</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #0b1220;
+      --panel: #121d30;
+      --panel-border: #263650;
+      --text: #f3f6fb;
+      --muted: #a9b6c9;
+      --accent: #56c7b5;
+      --accent-dark: #123d3a;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      background:
+        radial-gradient(ellipse at 15% 0%, rgba(41, 111, 126, .22), transparent 42%),
+        radial-gradient(ellipse at 100% 30%, rgba(55, 87, 151, .18), transparent 38%),
+        var(--bg);
+      color: var(--text);
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.6;
+    }
+    .container { width: min(1080px, calc(100% - 40px)); margin: 0 auto; }
+    header { padding: 28px 0; border-bottom: 1px solid rgba(169,182,201,.14); }
+    .brand { display: inline-flex; align-items: center; gap: 12px; font-size: 1.2rem; font-weight: 700; letter-spacing: .2px; }
+    .brand-mark {
+      width: 38px; height: 38px; display: grid; place-items: center;
+      border: 1px solid rgba(86,199,181,.55); border-radius: 11px;
+      color: var(--accent); background: rgba(86,199,181,.1);
+    }
+    main { flex: 1; padding: 76px 0 64px; }
+    .launch {
+      display: inline-flex; align-items: center; gap: 9px; padding: 7px 12px;
+      border: 1px solid rgba(86,199,181,.35); border-radius: 999px;
+      background: rgba(86,199,181,.09); color: #9be5d9;
+      font-size: .82rem; font-weight: 700; letter-spacing: .04em;
+      text-transform: uppercase;
+    }
+    .dot { width: 7px; height: 7px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 12px var(--accent); }
+    .eyebrow { margin: 22px 0 10px; color: var(--accent); font-weight: 700; }
+    h1 { max-width: 820px; margin: 0; font-size: clamp(2.35rem, 6vw, 4.6rem); line-height: 1.08; letter-spacing: -.045em; }
+    .intro { max-width: 760px; margin: 24px 0 0; color: var(--muted); font-size: 1.08rem; }
+    .services { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 54px; }
+    .service {
+      padding: 25px; border: 1px solid var(--panel-border); border-radius: 16px;
+      background: linear-gradient(155deg, rgba(18,29,48,.96), rgba(14,23,38,.92));
+    }
+    .icon { font-size: 1.65rem; }
+    h2 { margin: 13px 0 9px; font-size: 1.15rem; }
+    .service p { margin: 0; color: var(--muted); font-size: .96rem; }
+    .contact {
+      margin-top: 48px; padding: 30px; border: 1px solid var(--panel-border);
+      border-radius: 16px; background: rgba(18,29,48,.72);
+      display: flex; align-items: center; justify-content: space-between; gap: 24px;
+    }
+    .contact h2 { margin: 0 0 6px; font-size: 1.35rem; }
+    .contact p { margin: 0; color: var(--muted); }
+    .button {
+      display: inline-block; flex: 0 0 auto; padding: 12px 18px; border-radius: 9px;
+      background: var(--accent); color: #071a19; text-decoration: none; font-weight: 700;
+      transition: transform .15s ease, background .15s ease;
+    }
+    .button:hover { background: #79ddce; transform: translateY(-1px); }
+    footer { padding: 24px 0; border-top: 1px solid rgba(169,182,201,.14); color: var(--muted); font-size: .88rem; }
+    footer .container { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+    a:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+    @media (max-width: 760px) {
+      main { padding: 54px 0; }
+      .services { grid-template-columns: 1fr; margin-top: 38px; }
+      .contact { align-items: flex-start; flex-direction: column; }
+    }
+  </style>
+</head>
+<body style="direction: ltr; min-height: 901px;" dir="ltr" spellcheck="false">
+  <header>
+    <div class="container">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true">GS</span>
+        <span>Gladman Solutions</span>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      <div class="launch"> Platform launching soon</div>
+      <p class="eyebrow">VoIP Engineering &amp; Cloud Telephony</p>
+      <h1>Next-generation voice infrastructure for modern business.</h1>
+      <p class="intro">
+        We are engineering reliable, crystal-clear VoIP architectures, SIP trunking,
+        and cloud PBX deployments tailored for South African enterprises. Our full
+        digital portal is currently under active development.
+      </p>
+
+      <section class="services" aria-label="Our services">
+        <article class="service">
+          <div class="icon" aria-hidden="true">📡</div>
+          <h2>SIP Trunking &amp; Routing</h2>
+          <p>High-availability voice channels, automated failover routing, and seamless geographic and non-geographic number porting.</p>
+        </article>
+        <article class="service">
+          <div class="icon" aria-hidden="true">☁️</div>
+          <h2>Hosted Cloud PBX</h2>
+          <p>Scalable virtual switchboards featuring IVR call flows, ring groups, call recording, and multi-branch extensions.</p>
+        </article>
+        <article class="service">
+          <div class="icon" aria-hidden="true">🛡️</div>
+          <h2>QoS &amp; Network Diagnostics</h2>
+          <p>End-to-end latency optimisation, jitter mitigation, and secure VoIP traffic prioritisation across fibre and LTE links.</p>
+        </article>
+      </section>
+
+      <section class="contact" aria-labelledby="contact-heading">
+        <div>
+          <h2 id="contact-heading">Need VoIP consulting or technical support?</h2>
+          <p>While we finalise our client portal, contact our team for engineering consultations and project enquiries.</p>
+        </div>
+        <a class="button" href="mailto:info@cpt.gladmansolutions.co.za?subject=VoIP%20Engineering%20Inquiry%20-%20Gladman%20Solutions">
+          Contact our team
+        </a>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container">
+      <span>© 2026 Gladman Solutions</span>
+      <span>Cape Town, South Africa · <a href="https://gladmansolutions.co.za" style="color: inherit;">gladmansolutions.co.za</a></span>
+    </div>
+  </footer>
+
+
+</body></html>
