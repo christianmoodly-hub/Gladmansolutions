@@ -1,0 +1,16 @@
+<!-- sp:pagelayer/pl_post_props {"post_title":"What a business PBX actually does","post_status":"publish","post_date":"2026-12-01 09:00:00","post_author":"1","post_name":"what-a-business-pbx-does","featured_image":"{{theme_url}}\/images\/about-office.jpg","post_category":[],"post_tags":["PBX","VoIP"],"post_excerpt":"A PBX is the system that routes your business calls. Here is what it handles, and why the handset on the desk is only the visible part.","pagelayer-id":"pbx1props"} /-->
+<!-- sp:pagelayer/pl_row {"stretch":"auto","col_gap":10,"width_content":"auto","row_height":"default","overlay_hover_delay":400,"pagelayer-id":"pbx1r1"} -->
+<!-- sp:pagelayer/pl_col {"widget_space":15,"overlay_hover_delay":400,"pagelayer-id":"pbx1c1"} -->
+<!-- sp:pagelayer/pl_heading {"text":"A PBX is the private phone system that sits behind your business numbers. When a customer calls, the PBX decides whether that call rings a queue, a department, or a specific person.","heading_state":"normal","color":"$text","heading_typo":{"global-font":"text"},"pagelayer-id":"pbx1h1"} -->A PBX is the private phone system that sits behind your business numbers. When a customer calls, the PBX decides whether that call rings a queue, a department, or a specific person.<!-- /sp:pagelayer/pl_heading -->
+<!-- /sp:pagelayer/pl_col -->
+<!-- /sp:pagelayer/pl_row -->
+<!-- sp:pagelayer/pl_row {"stretch":"auto","col_gap":10,"width_content":"auto","row_height":"default","overlay_hover_delay":400,"pagelayer-id":"pbx1r2"} -->
+<!-- sp:pagelayer/pl_col {"widget_space":15,"overlay_hover_delay":400,"pagelayer-id":"pbx1c2"} -->
+<!-- sp:pagelayer/pl_heading {"text":"It also covers the everyday pieces people forget until they need them: hold music, voicemail, transfers, hunt groups, and after-hours routing. Without those, a missed call is just a missed call.","heading_state":"normal","color":"$text","heading_typo":{"global-font":"text"},"pagelayer-id":"pbx1h2"} -->It also covers the everyday pieces people forget until they need them: hold music, voicemail, transfers, hunt groups, and after-hours routing. Without those, a missed call is just a missed call.<!-- /sp:pagelayer/pl_heading -->
+<!-- /sp:pagelayer/pl_col -->
+<!-- /sp:pagelayer/pl_row -->
+<!-- sp:pagelayer/pl_row {"stretch":"auto","col_gap":10,"width_content":"auto","row_height":"default","overlay_hover_delay":400,"pagelayer-id":"pbx1r3"} -->
+<!-- sp:pagelayer/pl_col {"widget_space":15,"overlay_hover_delay":400,"pagelayer-id":"pbx1c3"} -->
+<!-- sp:pagelayer/pl_heading {"text":"Gladman Solutions designs that layer for offices that have outgrown a single handset or a stack of mobile phones. The goal is simple: the right person answers, and the call is easy to pass on.","heading_state":"normal","color":"$text","heading_typo":{"global-font":"text"},"pagelayer-id":"pbx1h3"} -->Gladman Solutions designs that layer for offices that have outgrown a single handset or a stack of mobile phones. The goal is simple: the right person answers, and the call is easy to pass on.<!-- /sp:pagelayer/pl_heading -->
+<!-- /sp:pagelayer/pl_col -->
+<!-- /sp:pagelayer/pl_row -->
